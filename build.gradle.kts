@@ -1,7 +1,5 @@
-defaultConfig {
-    applicationId = "com.ainiftypro.app"
-    minSdk = 23
-    targetSdk = 35
-    versionCode = 2
-    versionName = "1.1"
+plugins {
+id("com.android.application") version "8.7.3" apply false
+id("org.jetbrains.kotlin.android") version "2.0.21" apply false
+id("org.jetbrains.kotlin.plugin.compose") version "2.0.21" apply false
 }
